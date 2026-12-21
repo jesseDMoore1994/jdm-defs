@@ -79,7 +79,11 @@
     X(JDM_ARRAY_ERR_MAX_CAP, "Error: Array at max capacity") \
     X(JDM_ARRAY_ERR_ALLOC, "Error: Cannot allocate for array operation") \
     X(JDM_ARRAY_ERR_INVALID_IDX, "Error: Invalid array index") \
-    X(JDM_ARRAY_ERR_NOT_FOUND, "Error: Array element not found")
+    X(JDM_ARRAY_ERR_NOT_FOUND, "Error: Array element not found") \
+    X(JDM_DEQUE_ERR_MAX_CAP, "Error: Deque at max capacity") \
+    X(JDM_DEQUE_ERR_ALLOC, "Error: Cannot allocate for deque operation") \
+    X(JDM_DEQUE_ERR_INVALID_IDX, "Error: Invalid deque index") \
+    X(JDM_DEQUE_ERR_NOT_FOUND, "Error: Deque element not found")
 
 typedef enum {
 #define AS_ENUM(name, msg) name,
