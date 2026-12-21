@@ -5,7 +5,7 @@
 #include <string.h>
 
 // Macro to mark a variable as unused to avoid compiler warnings
-#define UNUSED(x) (void)(x)
+#define JDM_UNUSED(x) (void)(x)
 
 // Common data types
 #define u8 uint8_t
@@ -73,5 +73,40 @@
 
 #define JDM_NEXT_POWER_OF_TWO(x) \
     (JDM_IS_POWER_OF_TWO(x) ? (x) : (1 << (32 - __builtin_clz((x)))))
+
+#define JDM_STATUS_LIST(X) \
+    X(JDM_OK, "Success.") \
+    X(JDM_ARRAY_ERR_MAX_CAP, "Error: Array at max capacity") \
+    X(JDM_ARRAY_ERR_ALLOC, "Error: Cannot allocate for array operation") \
+    X(JDM_ARRAY_ERR_INVALID_IDX, "Error: Invalid array index") \
+    X(JDM_ARRAY_ERR_NOT_FOUND, "Error: Array element not found")
+
+typedef enum {
+#define AS_ENUM(name, msg) name,
+    JDM_STATUS_LIST(AS_ENUM)
+#undef AS_ENUM
+    JDM_STATUS_COUNT
+} jdm_status_t;
+
+static inline const char *jdm_status_name(jdm_status_t s) {
+    switch(s) {
+#define AS_NAME(name, msg) case name: #name;
+    JDM_STATUS_LIST(AS_NAME)
+#undef AS_NAME
+        default: return "JDM_ERR_UNKNOWN";
+    }
+}
+
+static inline const char *jdm_status_message(jdm_status_t s) {
+    static const char *messages[] = {
+#define AS_MSG(name, msg) msg,
+    JDM_STATUS_LIST(AS_MSG)
+#undef AS_MSG
+    };
+    if(s >= 0 && s < JDM_STATUS_COUNT) {
+        return messages[s];
+    }
+    return "Error: Unknown";
+}
 
 #endif  // JDM_DEFS_H
