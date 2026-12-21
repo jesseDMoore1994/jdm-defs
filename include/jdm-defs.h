@@ -84,7 +84,7 @@
     X(JDM_DEQUE_ERR_ALLOC, "Error: Cannot allocate for deque operation") \
     X(JDM_DEQUE_ERR_INVALID_IDX, "Error: Invalid deque index") \
     X(JDM_DEQUE_ERR_NOT_FOUND, "Error: Deque element not found") \
-    X(JDM_HASHMAP_ERR_MAX_CAP, "Error: Deque at max capacity") \
+    X(JDM_HASHMAP_ERR_MAX_CAP, "Error: Hashmap at max capacity") \
     X(JDM_HASHMAP_ERR_ALLOC, "Error: Cannot allocate for hashmap operation") \
     X(JDM_HASHMAP_ERR_BAD_KEY, "Error: Bad key for hashmap operation") \
     X(JDM_HASHMAP_ERR_KEY_NOT_FOUND, "Error: Key not found in hashmap")
