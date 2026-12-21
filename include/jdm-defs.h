@@ -91,7 +91,12 @@
     X(JDM_LIST_ERR_ALLOC, "Error: Cannot allocate for list operation") \
     X(JDM_LIST_ERR_INVALID_IDX, "Error: Invalid list index") \
     X(JDM_LIST_ERR_NOT_FOUND, "Error: List element not found") \
-    X(JDM_LIST_ERR_OUT_OF_RANGE, "Error: List operation out of range")
+    X(JDM_LIST_ERR_OUT_OF_RANGE, "Error: List operation out of range") \
+    X(JDM_STRING_ERR_ALLOC, "Error: Cannot allocate for string operation") \
+    X(JDM_STRING_ERR_INVALID_IDX, "Error: Invalid string index") \
+    X(JDM_STRING_ERR_NOT_FOUND, "Error: String element not found") \
+    X(JDM_STRING_ERR_OUT_OF_RANGE, "Error: String operation out of range") \
+    X(JDM_STRING_ERR_OVERFLOW, "Error: String operation overflow")
 
 typedef enum {
 #define AS_ENUM(name, msg) name,
