@@ -87,7 +87,11 @@
     X(JDM_HASHMAP_ERR_MAX_CAP, "Error: Hashmap at max capacity") \
     X(JDM_HASHMAP_ERR_ALLOC, "Error: Cannot allocate for hashmap operation") \
     X(JDM_HASHMAP_ERR_BAD_KEY, "Error: Bad key for hashmap operation") \
-    X(JDM_HASHMAP_ERR_KEY_NOT_FOUND, "Error: Key not found in hashmap")
+    X(JDM_HASHMAP_ERR_KEY_NOT_FOUND, "Error: Key not found in hashmap") \
+    X(JDM_LIST_ERR_ALLOC, "Error: Cannot allocate for list operation") \
+    X(JDM_LIST_ERR_INVALID_IDX, "Error: Invalid list index") \
+    X(JDM_LIST_ERR_NOT_FOUND, "Error: List element not found") \
+    X(JDM_LIST_ERR_OUT_OF_RANGE, "Error: List operation out of range")
 
 typedef enum {
 #define AS_ENUM(name, msg) name,
