@@ -96,7 +96,9 @@
     X(JDM_STRING_ERR_INVALID_IDX, "Error: Invalid string index") \
     X(JDM_STRING_ERR_NOT_FOUND, "Error: String element not found") \
     X(JDM_STRING_ERR_OUT_OF_RANGE, "Error: String operation out of range") \
-    X(JDM_STRING_ERR_OVERFLOW, "Error: String operation overflow")
+    X(JDM_STRING_ERR_OVERFLOW, "Error: String operation overflow") \
+    X(JDM_PRIOQUEUE_ERR_MAX_CAP, "Error: Prioqueue at max capacity") \
+    X(JDM_PRIOQUEUE_ERR_ALLOC, "Error: Cannot allocate for prioqueue operation")
 
 typedef enum {
 #define AS_ENUM(name, msg) name,
@@ -125,5 +127,14 @@ static inline const char *jdm_status_message(jdm_status_t s) {
     }
     return "Error: Unknown";
 }
+
+/*
+* API parameter conventions
+1. Object / Context (Ctx *ctx)
+2. Inputs (const Type *in, paired with size_t in_len)
+3. In-Out / Outputs (Type *out, paired with size_t out_cap)
+4. Modifiers / Flags (uint32_t flags)
+5. Callbacks & User Data (CallbackFn cb, void *user_data)
+*/
 
 #endif  // JDM_DEFS_H
