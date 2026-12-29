@@ -101,7 +101,7 @@
     X(JDM_PRIOQUEUE_ERR_ALLOC, "Error: Cannot allocate for prioqueue operation") \
     X(JDM_PRIOQUEUE_ERR_OUT_OF_RANGE, "Error: Prioqueue operation out of range") \
     X(JDM_RING_BUFFER_ERR_OUT_OF_RANGE, "Error: Ring buffer operation out of range") \
-    X(JDM_NNG_ERR_ALLOC, "Error: Cannot allocate for NNG operation")
+    X(JDM_NNG_ERR, "Error: NNG operation failed, check NNG result")
 
 typedef enum {
 #define AS_ENUM(name, msg) name,
