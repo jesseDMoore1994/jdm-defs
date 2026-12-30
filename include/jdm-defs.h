@@ -101,7 +101,39 @@
     X(JDM_PRIOQUEUE_ERR_ALLOC, "Error: Cannot allocate for prioqueue operation") \
     X(JDM_PRIOQUEUE_ERR_OUT_OF_RANGE, "Error: Prioqueue operation out of range") \
     X(JDM_RING_BUFFER_ERR_OUT_OF_RANGE, "Error: Ring buffer operation out of range") \
-    X(JDM_NNG_ERR, "Error: NNG operation failed, check NNG result")
+    X(JDM_NNG_EINTR, "Error: NNG_EINTR") \
+    X(JDM_NNG_ENOMEM, "Error: NNG_ENOMEM") \
+    X(JDM_NNG_EINVAL, "Error: NNG_EINVAL") \
+    X(JDM_NNG_EBUSY, "Error: NNG_EBUSY") \
+    X(JDM_NNG_ETIMEDOUT, "Error: NNG_ETIMEDOUT") \
+    X(JDM_NNG_ECONNREFUSED, "Error: NNG_ECONNREFUSED") \
+    X(JDM_NNG_ECLOSED, "Error: NNG_ECLOSED") \
+    X(JDM_NNG_EAGAIN, "Error: NNG_EAGAIN") \
+    X(JDM_NNG_ENOTSUP, "Error: NNG_ENOTSUP") \
+    X(JDM_NNG_EADDRINUSE, "Error: NNG_EADDRINUSE") \
+    X(JDM_NNG_ESTATE, "Error: NNG_ESTATE") \
+    X(JDM_NNG_ENOENT, "Error: NNG_ENOENT") \
+    X(JDM_NNG_EPROTO, "Error: NNG_EPROTO") \
+    X(JDM_NNG_EUNREACHABLE, "Error: NNG_EUREACHABLE") \
+    X(JDM_NNG_EADDRINVAL, "Error: NNG_EADDRINVAL") \
+    X(JDM_NNG_EPERM, "Error: NNG_EPERM") \
+    X(JDM_NNG_EMSGSIZE, "Error: NNG_EMSGSIZE") \
+    X(JDM_NNG_ECONNABORTED, "Error: NNG_ECONNABORTED") \
+    X(JDM_NNG_ECONNRESET, "Error: NNG_ECONNRESET") \
+    X(JDM_NNG_ECANCELED, "Error: NNG_ECANCELED") \
+    X(JDM_NNG_ENOFILES, "Error: NNG_ENOFILES") \
+    X(JDM_NNG_ENOSPC, "Error: NNG_ENOSPC") \
+    X(JDM_NNG_EEXIST, "Error: NNG_EEXIST") \
+    X(JDM_NNG_EREADONLY, "Error: NNG_EREADONLY") \
+    X(JDM_NNG_EWRITEONLY, "Error: NNG_EWRITEONLY") \
+    X(JDM_NNG_ECRYPTO, "Error: NNG_ECRYPTO") \
+    X(JDM_NNG_EPEERAUTH, "Error: NNG_EPEERAUTH") \
+    X(JDM_NNG_EBADTYPE, "Error: NNG_EBADTYPE") \
+    X(JDM_NNG_ECONNSHUT, "Error: NNG_ECONNSHUT") \
+    X(JDM_NNG_ESTOPPED, "Error: NNG_ESTOPPED") \
+    X(JDM_NNG_EINTERNAL, "Error: NNG_EINTERNAL") \
+    X(JDM_NNG_ESYSERR, "Error: NNG_ESYSERR") \
+    X(JDM_NNG_ETRANERR, "Error: NNG_ETRANERR")
 
 typedef enum {
 #define AS_ENUM(name, msg) name,
