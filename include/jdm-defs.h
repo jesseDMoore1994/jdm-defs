@@ -133,7 +133,8 @@
     X(JDM_NNG_ESTOPPED, "Error: NNG_ESTOPPED") \
     X(JDM_NNG_EINTERNAL, "Error: NNG_EINTERNAL") \
     X(JDM_NNG_ESYSERR, "Error: NNG_ESYSERR") \
-    X(JDM_NNG_ETRANERR, "Error: NNG_ETRANERR")
+    X(JDM_NNG_ETRANERR, "Error: NNG_ETRANERR") \
+    X(JDM_ERR_UNKNOWN, "Error: An unkown error has occurred.")
 
 typedef enum {
 #define AS_ENUM(name, msg) name,
